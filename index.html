@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SchoolPro — friendly school management software for admission, attendance, fees, exams and results, class routine, SMS notifications, library and transport.">
+  <title>SchoolPro — School Management Software</title>
+
+  <!-- Bootstrap 5 (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom styles -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg" id="mainNavbar" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand brand" href="#home" aria-label="SchoolPro home">
+          <span class="brand-icon"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></span>
+          <span>School<span class="brand-accent">Pro</span></span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#roles">For Who</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a href="#contact" class="btn btn-accent btn-sm px-4 py-2">Get Free Demo</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-3" aria-hidden="true"></div>
+
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 text-center text-lg-start">
+            <span class="eyebrow-badge">
+              <i class="bi bi-stars" aria-hidden="true"></i> Made for schools in Bangladesh
+            </span>
+            <h1 class="hero-title">Manage your whole school, <span class="text-highlight">happily in one place</span></h1>
+            <p class="hero-subtitle">
+              Admission, attendance, fees, exams and results, class routine, SMS notifications,
+              library and transport — SchoolPro keeps daily school life organised for admins,
+              teachers, students and parents.
+            </p>
+
+            <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
+              <a href="#contact" class="btn btn-accent btn-lg px-4">Get Free Demo <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+              <a href="#pricing" class="btn btn-outline-custom btn-lg px-4">View Pricing</a>
+            </div>
+
+            <ul class="hero-points list-unstyled d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start mt-4 mb-0">
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Free demo</li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> No credit card required</li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Free staff training</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6">
+            <!-- Dashboard preview (built with HTML/CSS — replace with a real product screenshot if available) -->
+            <div class="dashboard-card" aria-label="Preview of the SchoolPro dashboard">
+              <div class="dashboard-head">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                </div>
+                <span class="dashboard-title">SchoolPro Dashboard</span>
+                <span class="badge bg-primary-subtle text-primary rounded-pill">Today</span>
+              </div>
+
+              <div class="row g-3 mt-1">
+                <div class="col-6">
+                  <div class="mini-stat mini-stat-blue">
+                    <span class="mini-stat-label">Present today</span>
+                    <span class="mini-stat-value">92%</span>
+                    <div class="progress mt-2" role="progressbar" aria-label="Attendance 92 percent" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                      <div class="progress-bar" style="width:92%"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="mini-stat mini-stat-yellow">
+                    <span class="mini-stat-label">Fees collected</span>
+                    <span class="mini-stat-value">৳4,85,000</span>
+                    <small class="text-success fw-bold"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> This month</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <strong class="dashboard-subtitle">Weekly attendance</strong>
+                  <span class="text-primary small fw-bold">Class 6 — A</span>
+                </div>
+                <div class="chart-bars" aria-hidden="true">
+                  <div class="chart-bar" style="--h:55%"></div>
+                  <div class="chart-bar" style="--h:78%"></div>
+                  <div class="chart-bar chart-bar-accent" style="--h:68%"></div>
+                  <div class="chart-bar" style="--h:92%"></div>
+                  <div class="chart-bar chart-bar-accent" style="--h:84%"></div>
+                </div>
+                <div class="chart-days"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span></div>
+              </div>
+
+              <div class="dashboard-list mt-3">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="list-icon bg-primary-subtle text-primary"><i class="bi bi-chat-left-text-fill" aria-hidden="true"></i></span>
+                  <span class="small fw-semibold">SMS sent to parents about tomorrow&rsquo;s exam</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <span class="list-icon bg-warning-subtle text-warning-emphasis"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                  <span class="small fw-semibold">Half-yearly results published</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STATISTICS (PLACEHOLDER) ================= -->
+        <!-- PLACEHOLDER STATISTICS: Replace the sample numbers below with your real
+             school / student / teacher counts before launch. -->
+        <div class="stats-strip mt-5" aria-label="SchoolPro statistics (placeholder figures)">
+          <div class="row text-center g-4">
+            <div class="col-6 col-lg-3">
+              <p class="stat-number"><span class="counter" data-count="500">0</span>+</p>
+              <p class="stat-label">Schools onboard <span class="placeholder-tag">[Placeholder]</span></p>
+            </div>
+            <div class="col-6 col-lg-3">
+              <p class="stat-number"><span class="counter" data-count="120000">0</span>+</p>
+              <p class="stat-label">Students managed <span class="placeholder-tag">[Placeholder]</span></p>
+            </div>
+            <div class="col-6 col-lg-3">
+              <p class="stat-number"><span class="counter" data-count="8000">0</span>+</p>
+              <p class="stat-label">Teachers connected <span class="placeholder-tag">[Placeholder]</span></p>
+            </div>
+            <div class="col-6 col-lg-3">
+              <p class="stat-number"><span class="counter" data-count="98">0</span>%</p>
+              <p class="stat-label">Schools renew yearly <span class="placeholder-tag">[Placeholder]</span></p>
+            </div>
+          </div>
+        </div>
+        <!-- /STATISTICS PLACEHOLDER -->
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head text-center mx-auto">
+          <span class="eyebrow-badge eyebrow-blue">Everything you need</span>
+          <h2 class="section-title">Powerful features, <span class="text-highlight">simple for everyone</span></h2>
+          <p class="section-subtitle">No complicated setup. Every module works together so information is entered once and used everywhere.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-md-6 col-lg-3">
+            <article class="feature-card h-100">
+              <span class="feature-icon icon-blue"><i class="bi bi-person-plus-fill" aria-hidden="true"></i></span>
+              <h3>Admission</h3>
+              <p>Online admission forms, application tracking and a merit list — admit new students in minutes, without the paper pile-up.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="feature-card h-100">
+              <span class="feature-icon icon-yellow"><i class="bi bi-calendar-check-fill" aria-hidden="true"></i></span>
+              <h3>Attendance</h3>
+              <p>Take attendance class by class in seconds, with daily, monthly and holiday reports for office and parents.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="feature-card h-100">
+              <span class="feature-icon icon-blue"><i class="bi bi-wallet2" aria-hidden="true"></i></span>
+              <h3>Fees</h3>
+              <p>Fee plans, invoices, receipts and due reminders. Collect fees with bKash, Nagad, bank or cash and track every taka.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="feature-card h-100">
+              <span class="feature-icon icon-yellow"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+              <h3>Exams and Results</h3>
+              <p>Create exams, enter marks once, and generate report cards, tabulation sheets and GPA results instantly.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="feature-card h-100">
+              <span class="feature-icon icon-yellow"><i class="bi bi-calendar3" aria-hidden="true"></i></span>
+              <h3>Class Routine</h3>
+              <p>Build class routines and exam schedules, spot teacher clashes early, and share the routine with everyone.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="feature-card h-100">
+              <span class="feature-icon icon-blue"><i class="bi bi-chat-text-fill" aria-hidden="true"></i></span>
+              <h3>SMS Notifications</h3>
+              <p>Send attendance alerts, fee reminders, exam notices and result updates to parents by SMS in one click.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="feature-card h-100">
+              <span class="feature-icon icon-blue"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+              <h3>Library</h3>
+              <p>Catalogue books, issue and return with due-date tracking, and see who borrowed what — all in one place.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="feature-card h-100">
+              <span class="feature-icon icon-yellow"><i class="bi bi-bus-front-fill" aria-hidden="true"></i></span>
+              <h3>Transport</h3>
+              <p>Manage vehicles, routes, drivers and student transport subscriptions, with fee collection built in.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ROLE TABS ================= -->
+    <section class="section section-soft" id="roles">
+      <div class="container">
+        <div class="section-head text-center mx-auto">
+          <span class="eyebrow-badge eyebrow-blue">For every role</span>
+          <h2 class="section-title">Built for <span class="text-highlight">admins, teachers, students &amp; parents</span></h2>
+          <p class="section-subtitle">Everyone sees exactly what they need — nothing more, nothing less. Tap a role to see how SchoolPro helps them.</p>
+        </div>
+
+        <!-- Role tab buttons (vanilla JS in js/main.js) -->
+        <div class="role-tabs-wrap mt-4">
+          <div class="role-tabs" role="tablist" aria-label="Choose a user role">
+            <button type="button" class="role-tab active" role="tab" id="tab-admin"
+                    aria-controls="panel-admin" aria-selected="true" data-role-tab="admin">
+              <i class="bi bi-shield-lock-fill" aria-hidden="true"></i> Admin
+            </button>
+            <button type="button" class="role-tab" role="tab" id="tab-teacher"
+                    aria-controls="panel-teacher" aria-selected="false" tabindex="-1" data-role-tab="teacher">
+              <i class="bi bi-person-workspace" aria-hidden="true"></i> Teacher
+            </button>
+            <button type="button" class="role-tab" role="tab" id="tab-student"
+                    aria-controls="panel-student" aria-selected="false" tabindex="-1" data-role-tab="student">
+              <i class="bi bi-mortarboard-fill" aria-hidden="true"></i> Student
+            </button>
+            <button type="button" class="role-tab" role="tab" id="tab-parent"
+                    aria-controls="panel-parent" aria-selected="false" tabindex="-1" data-role-tab="parent">
+              <i class="bi bi-people-fill" aria-hidden="true"></i> Parent
+            </button>
+          </div>
+        </div>
+
+        <div class="role-panels mt-4">
+          <!-- Admin panel -->
+          <div class="role-panel active" role="tabpanel" id="panel-admin" aria-labelledby="tab-admin" data-role-panel="admin">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-6">
+                <h3>For Admins — the whole school at a glance</h3>
+                <p>School leaders get one clear dashboard for admissions, fee collection, attendance and results across every class and section.</p>
+                <ul class="role-list">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Institution, classes, sections and user management</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Fee collection reports and due lists by class</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Exam setup, result publication and printable report cards</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Send SMS to all guardians or a single class in one click</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom px-4 mt-2">See the Admin Dashboard</a>
+              </div>
+              <div class="col-lg-6">
+                <div class="role-visual role-visual-blue">
+                  <p class="role-visual-title"><i class="bi bi-speedometer2" aria-hidden="true"></i> Admin overview</p>
+                  <div class="role-visual-row"><span>Admission applications</span><strong>248 new</strong></div>
+                  <div class="role-visual-row"><span>Fees collected (month)</span><strong>৳4,85,000</strong></div>
+                  <div class="role-visual-row"><span>Students present today</span><strong>1,146 / 1,242</strong></div>
+                  <div class="role-visual-row"><span>Pending results</span><strong>3 classes</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Teacher panel -->
+          <div class="role-panel" role="tabpanel" id="panel-teacher" aria-labelledby="tab-teacher" data-role-panel="teacher" hidden>
+            <div class="row align-items-center g-4">
+              <div class="col-lg-6">
+                <h3>For Teachers — less paperwork, more teaching</h3>
+                <p>Take attendance, follow the class routine and enter marks from a phone or the classroom computer — even between periods.</p>
+                <ul class="role-list">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> One-tap attendance for every class you teach</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Your routine and exam duty schedule in one view</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Enter marks once — results and rankings build themselves</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Message guardians about homework or notices</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom px-4 mt-2">See the Teacher View</a>
+              </div>
+              <div class="col-lg-6">
+                <div class="role-visual role-visual-yellow">
+                  <p class="role-visual-title"><i class="bi bi-journal-check" aria-hidden="true"></i> Teacher today</p>
+                  <div class="role-visual-row"><span>Class 6-A attendance</span><strong>Done · 41/44</strong></div>
+                  <div class="role-visual-row"><span>Next class</span><strong>Mathematics · 10:15</strong></div>
+                  <div class="role-visual-row"><span>Marks to enter</span><strong>English — 12 left</strong></div>
+                  <div class="role-visual-row"><span>SMS to guardians</span><strong>Sent</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Student panel -->
+          <div class="role-panel" role="tabpanel" id="panel-student" aria-labelledby="tab-student" data-role-panel="student" hidden>
+            <div class="row align-items-center g-4">
+              <div class="col-lg-6">
+                <h3>For Students — always know what&rsquo;s next</h3>
+                <p>Students can check their routine, upcoming exams, results and library books without queuing at the office.</p>
+                <ul class="role-list">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Daily class routine and exam schedule</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Results and report cards as soon as they are published</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Library books issued, due dates and fine-free returns</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Transport route and pickup details</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom px-4 mt-2">See the Student View</a>
+              </div>
+              <div class="col-lg-6">
+                <div class="role-visual role-visual-blue">
+                  <p class="role-visual-title"><i class="bi bi-backpack-fill" aria-hidden="true"></i> Student home</p>
+                  <div class="role-visual-row"><span>Next exam</span><strong>Bangla · Sun 9:00</strong></div>
+                  <div class="role-visual-row"><span>Last result</span><strong>GPA 5.00</strong></div>
+                  <div class="role-visual-row"><span>Library book due</span><strong>Fri, 12 Dec</strong></div>
+                  <div class="role-visual-row"><span>Bus route</span><strong>Route 3 · Stop 5</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parent panel -->
+          <div class="role-panel" role="tabpanel" id="panel-parent" aria-labelledby="tab-parent" data-role-panel="parent" hidden>
+            <div class="row align-items-center g-4">
+              <div class="col-lg-6">
+                <h3>For Parents — stay close, wherever you are</h3>
+                <p>Parents receive SMS and app updates for attendance, fees and results, so they never miss an important notice again.</p>
+                <ul class="role-list">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Instant SMS when your child is absent or late</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Fee dues, payment receipts and online payment</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Exam results and progress updates as published</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Official school notices in one place</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom px-4 mt-2">See the Parent View</a>
+              </div>
+              <div class="col-lg-6">
+                <div class="role-visual role-visual-yellow">
+                  <p class="role-visual-title"><i class="bi bi-phone-fill" aria-hidden="true"></i> Parent alerts</p>
+                  <div class="role-visual-row"><span>Attendance today</span><strong>Present</strong></div>
+                  <div class="role-visual-row"><span>Fee due</span><strong>৳1,200 · Dec</strong></div>
+                  <div class="role-visual-row"><span>Result published</span><strong>Half-yearly</strong></div>
+                  <div class="role-visual-row"><span>School notice</span><strong>Winter break</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING ================= -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head text-center mx-auto">
+          <span class="eyebrow-badge eyebrow-blue">Simple pricing in BDT</span>
+          <h2 class="section-title">Fair prices for <span class="text-highlight">schools of every size</span></h2>
+          <p class="section-subtitle">Start free with a demo. Pay monthly, or switch to yearly and save 20%.</p>
+        </div>
+
+        <!-- Monthly / Yearly toggle (vanilla JS in js/main.js) -->
+        <div class="billing-toggle mt-4" aria-label="Billing period">
+          <span class="billing-label active" id="labelMonthly">Monthly</span>
+          <div class="form-check form-switch billing-switch">
+            <input class="form-check-input" type="checkbox" role="switch" id="billingToggle"
+                   aria-label="Toggle yearly billing" aria-describedby="labelYearly">
+          </div>
+          <span class="billing-label" id="labelYearly">Yearly <span class="save-badge">Save 20%</span></span>
+        </div>
+
+        <div class="row g-4 mt-3 align-items-stretch justify-content-center">
+          <!-- Basic -->
+          <div class="col-md-6 col-lg-4">
+            <article class="price-card h-100">
+              <p class="plan-name">Basic</p>
+              <p class="plan-for">For small schools getting started</p>
+              <p class="plan-price">
+                <span class="currency">৳</span><span class="price-amount" data-monthly="1500" data-yearly="1200" data-yearly-total="14,400">1,500</span>
+              </p>
+              <p class="billing-note" data-monthly-note="per month, billed monthly" data-yearly-note="per month, billed yearly (৳14,400/year)">per month, billed monthly</p>
+              <p class="plan-students"><i class="bi bi-people-fill" aria-hidden="true"></i> Up to <strong>300 students</strong></p>
+              <ul class="plan-features">
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Admission &amp; student records</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Attendance &amp; class routine</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Fees &amp; printable receipts</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Exams &amp; results</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> SMS notifications (pay as you go)</li>
+                <li class="plan-excluded"><i class="bi bi-x-lg" aria-hidden="true"></i> Library &amp; transport modules</li>
+                <li class="plan-excluded"><i class="bi bi-x-lg" aria-hidden="true"></i> Online payment gateway</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline-custom w-100 mt-auto">Start with Basic</a>
+            </article>
+          </div>
+
+          <!-- Standard (popular) -->
+          <div class="col-md-6 col-lg-4">
+            <article class="price-card price-card-popular h-100">
+              <span class="popular-badge"><i class="bi bi-star-fill" aria-hidden="true"></i> Most Popular</span>
+              <p class="plan-name">Standard</p>
+              <p class="plan-for">For growing schools that need it all</p>
+              <p class="plan-price">
+                <span class="currency">৳</span><span class="price-amount" data-monthly="3500" data-yearly="2800" data-yearly-total="33,600">3,500</span>
+              </p>
+              <p class="billing-note" data-monthly-note="per month, billed monthly" data-yearly-note="per month, billed yearly (৳33,600/year)">per month, billed monthly</p>
+              <p class="plan-students"><i class="bi bi-people-fill" aria-hidden="true"></i> Up to <strong>1,000 students</strong></p>
+              <ul class="plan-features">
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Everything in Basic, plus:</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Library &amp; transport modules</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Online payment (bKash / Nagad / card)</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> SMS notifications included pack</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Parent &amp; student portal access</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Priority phone &amp; chat support</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Free data migration &amp; training</li>
+              </ul>
+              <a href="#contact" class="btn btn-accent w-100 mt-auto">Start with Standard</a>
+            </article>
+          </div>
+
+          <!-- Premium -->
+          <div class="col-md-6 col-lg-4">
+            <article class="price-card h-100">
+              <p class="plan-name">Premium</p>
+              <p class="plan-for">For large schools &amp; school groups</p>
+              <p class="plan-price"><span class="price-custom">Custom</span></p>
+              <p class="billing-note">tailored to your school size</p>
+              <p class="plan-students"><i class="bi bi-people-fill" aria-hidden="true"></i> <strong>Unlimited students</strong></p>
+              <ul class="plan-features">
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Everything in Standard, plus:</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Multiple campuses / branches</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Custom report cards &amp; branding</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Dedicated account manager</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> API &amp; custom integrations</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> On-site training &amp; 24/7 support</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline-custom w-100 mt-auto">Talk to Sales</a>
+            </article>
+          </div>
+        </div>
+
+        <p class="text-center pricing-footnote mt-4">
+          <i class="bi bi-shield-check text-primary" aria-hidden="true"></i>
+          All plans include free setup help and staff training. Prices in BDT, VAT may apply.
+          Yearly billing saves 20% — Basic ৳14,400/year, Standard ৳33,600/year.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS (PLACEHOLDER) ================= -->
+    <!-- PLACEHOLDER TESTIMONIALS: Replace the sample names, schools, quotes and
+         initial avatars below with real client testimonials (and photos, with
+         permission) before launch. -->
+    <section class="section section-soft" id="testimonials">
+      <div class="container">
+        <div class="section-head text-center mx-auto">
+          <span class="eyebrow-badge eyebrow-blue">Loved by schools</span>
+          <h2 class="section-title">What school leaders <span class="text-highlight">say about us</span></h2>
+          <p class="section-subtitle">Sample stories below are placeholders — your school could be featured here soon.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-md-6 col-lg-4">
+            <article class="testimonial-card h-100">
+              <div class="testimonial-stars" aria-label="Rated 5 out of 5">
+                <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+              </div>
+              <blockquote>
+                <p>&ldquo;Fee collection used to take our office a full week every month. With SchoolPro, receipts, dues and reminders happen in a day — and parents pay on time.&rdquo;</p>
+              </blockquote>
+              <footer class="testimonial-person">
+                <span class="avatar avatar-blue" aria-hidden="true">MA</span>
+                <span>
+                  <strong>Md. Abdul Karim</strong>
+                  <small>Principal — [Placeholder School Name], Dhaka</small>
+                </span>
+              </footer>
+              <span class="placeholder-tag mt-2">[Placeholder testimonial]</span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="testimonial-card h-100">
+              <div class="testimonial-stars" aria-label="Rated 5 out of 5">
+                <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+              </div>
+              <blockquote>
+                <p>&ldquo;I take attendance and enter marks from my phone between classes. Result day went from three days of calculations to one afternoon of checking.&rdquo;</p>
+              </blockquote>
+              <footer class="testimonial-person">
+                <span class="avatar avatar-yellow" aria-hidden="true">FR</span>
+                <span>
+                  <strong>Fatema Rahman</strong>
+                  <small>Senior Teacher — [Placeholder School Name], Chattogram</small>
+                </span>
+              </footer>
+              <span class="placeholder-tag mt-2">[Placeholder testimonial]</span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="testimonial-card h-100">
+              <div class="testimonial-stars" aria-label="Rated 5 out of 5">
+                <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+              </div>
+              <blockquote>
+                <p>&ldquo;As a parent I get an SMS the moment my son is marked absent, and I can pay fees without visiting the school office. That peace of mind is priceless.&rdquo;</p>
+              </blockquote>
+              <footer class="testimonial-person">
+                <span class="avatar avatar-blue" aria-hidden="true">SH</span>
+                <span>
+                  <strong>Shahanara Haque</strong>
+                  <small>Guardian — [Placeholder School Name], Sylhet</small>
+                </span>
+              </footer>
+              <span class="placeholder-tag mt-2">[Placeholder testimonial]</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /TESTIMONIALS PLACEHOLDER -->
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head text-center mx-auto">
+          <span class="eyebrow-badge eyebrow-blue">Questions</span>
+          <h2 class="section-title">Frequently asked <span class="text-highlight">questions</span></h2>
+          <p class="section-subtitle">Can&rsquo;t find your answer? Book a free demo and we&rsquo;ll walk you through everything.</p>
+        </div>
+
+        <div class="accordion faq-accordion mx-auto" id="faqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                How long does it take to set up SchoolPro for our school?
+              </button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Most schools are live within 2–3 days. We help you add classes, sections, teachers and students,
+                and we migrate existing student data from Excel for you. Staff training is included in every plan.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                Do parents and students need to install an app?
+              </button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                No app is required. Parents and students can use the web portal on any phone or computer, and
+                important updates — attendance, fees and results — also arrive by SMS, so nothing is missed.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                Which payment methods can we accept for fees?
+              </button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                On Standard and Premium plans you can accept bKash, Nagad, cards and bank payments online,
+                alongside cash collection at the office. Every payment generates an instant digital receipt.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                How does the yearly discount work?
+              </button>
+            </h3>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yearly billing saves 20%. Basic is ৳1,200/month billed yearly (৳14,400/year) instead of ৳1,500/month,
+                and Standard is ৳2,800/month billed yearly (৳33,600/year) instead of ৳3,500/month. Use the toggle
+                in the pricing section to compare.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                What kind of support and training do we get?
+              </button>
+            </h3>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Every plan includes free staff training and setup help. Standard adds priority phone and chat
+                support, and Premium includes a dedicated manager and on-site training. Support is available in Bangla and English.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                Can SchoolPro handle our exam system and report cards?
+              </button>
+            </h3>
+            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes. Set up terms and subjects, enter marks once, and SchoolPro calculates totals, GPA, grade and
+                class position automatically — then prints report cards and tabulation sheets in your school&rsquo;s format.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT / GET FREE DEMO ================= -->
+    <section class="section section-soft" id="contact">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5 text-center text-lg-start">
+            <span class="eyebrow-badge eyebrow-blue">Get a free demo</span>
+            <h2 class="section-title">See SchoolPro <span class="text-highlight">with your own school data</span></h2>
+            <p class="section-subtitle mx-lg-0">Tell us about your school and we&rsquo;ll set up a personalised demo — with your classes, your routine, your fees.</p>
+            <ul class="contact-points list-unstyled mt-4">
+              <li><i class="bi bi-telephone-fill" aria-hidden="true"></i> <span><strong>Call us:</strong> +880 1XXX-XXXXXX <span class="placeholder-tag">[Placeholder]</span></span></li>
+              <li><i class="bi bi-envelope-fill" aria-hidden="true"></i> <span><strong>Email:</strong> hello@schoolpro.example <span class="placeholder-tag">[Placeholder]</span></span></li>
+              <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> <span><strong>Office:</strong> [Placeholder address], Dhaka, Bangladesh</span></li>
+              <li><i class="bi bi-clock-fill" aria-hidden="true"></i> <span><strong>Hours:</strong> Sat–Thu, 9:00 AM – 6:00 PM</span></li>
+            </ul>
+            <div class="demo-perks mt-4">
+              <span><i class="bi bi-check-circle-fill" aria-hidden="true"></i> 30-minute personalised demo</span>
+              <span><i class="bi bi-check-circle-fill" aria-hidden="true"></i> No obligation</span>
+              <span><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Bangla or English</span>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="form-card">
+              <h3 class="form-title">Book your free demo</h3>
+              <p class="form-sub">Fields marked * are required. We usually reply within one working day.</p>
+
+              <!-- Success message (shown by js/main.js after valid submission) -->
+              <div class="alert alert-success d-none" id="demoSuccess" role="alert" tabindex="-1">
+                <i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>
+                <span id="demoSuccessText">Thank you! Your demo request has been received. We&rsquo;ll contact you shortly.</span>
+              </div>
+              <!-- NOTE: This is a front-end demo form. Connect it to your backend / CRM
+                   (e.g. by setting a real action URL) before launch. -->
+
+              <form id="demoForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fieldName" class="form-label">Your name *</label>
+                    <input type="text" class="form-control" id="fieldName" name="name"
+                           placeholder="e.g. Md. Rahim Uddin" autocomplete="name" required minlength="3">
+                    <div class="invalid-feedback">Please enter your full name (at least 3 characters).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="fieldSchool" class="form-label">School name *</label>
+                    <input type="text" class="form-control" id="fieldSchool" name="schoolName"
+                           placeholder="e.g. Ideal Model School" autocomplete="organization" required minlength="3">
+                    <div class="invalid-feedback">Please enter your school name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="fieldPhone" class="form-label">Mobile number *</label>
+                    <input type="tel" class="form-control" id="fieldPhone" name="phone"
+                           placeholder="01XXXXXXXXX" autocomplete="tel" inputmode="tel" required>
+                    <div class="invalid-feedback">Please enter a valid Bangladeshi mobile number, e.g. 01712345678.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="fieldEmail" class="form-label">Email address *</label>
+                    <input type="email" class="form-control" id="fieldEmail" name="email"
+                           placeholder="you@yourschool.edu" autocomplete="email" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="fieldStudents" class="form-label">Number of students *</label>
+                    <select class="form-select" id="fieldStudents" name="students" required>
+                      <option value="" selected disabled>Select a range</option>
+                      <option value="up-to-300">Up to 300 (Basic)</option>
+                      <option value="301-1000">301 – 1,000 (Standard)</option>
+                      <option value="over-1000">Over 1,000 (Premium)</option>
+                    </select>
+                    <div class="invalid-feedback">Please select your school size.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="fieldInterest" class="form-label">I&rsquo;m most interested in</label>
+                    <select class="form-select" id="fieldInterest" name="interest">
+                      <option selected>Everything — full tour</option>
+                      <option>Admission &amp; attendance</option>
+                      <option>Fees &amp; online payment</option>
+                      <option>Exams &amp; results</option>
+                      <option>SMS notifications for parents</option>
+                      <option>Library &amp; transport</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="fieldMessage" class="form-label">Message <span class="text-muted fw-normal">(optional)</span></label>
+                    <textarea class="form-control" id="fieldMessage" name="message" rows="4"
+                              placeholder="Tell us anything else — your current challenges, preferred demo time, etc."></textarea>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-accent btn-lg w-100 mt-4">
+                  <i class="bi bi-calendar-heart-fill me-2" aria-hidden="true"></i>Request My Free Demo
+                </button>
+                <p class="form-privacy text-center mt-3 mb-0">
+                  <i class="bi bi-lock-fill" aria-hidden="true"></i> Your information stays private. No spam, ever.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <a class="brand brand-footer" href="#home" aria-label="SchoolPro home">
+            <span class="brand-icon"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></span>
+            <span>School<span class="brand-accent">Pro</span></span>
+          </a>
+          <p class="footer-text mt-3">
+            Friendly school management software for schools across Bangladesh — admission to results,
+            fees to SMS, all in one happy place.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="SchoolPro on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="SchoolPro on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="#" aria-label="SchoolPro on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-heading">Product</h3>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#roles">For Who</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Get Free Demo</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h3 class="footer-heading">Features</h3>
+          <ul class="footer-links">
+            <li><a href="#features">Admission &amp; Attendance</a></li>
+            <li><a href="#features">Fees &amp; Online Payment</a></li>
+            <li><a href="#features">Exams and Results</a></li>
+            <li><a href="#features">SMS, Library &amp; Transport</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-links footer-contact">
+            <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> [Placeholder address], Dhaka, Bangladesh</li>
+            <li><i class="bi bi-telephone-fill" aria-hidden="true"></i> +880 1XXX-XXXXXX</li>
+            <li><i class="bi bi-envelope-fill" aria-hidden="true"></i> hello@schoolpro.example</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="mb-0 small">&copy; <span id="currentYear">2026</span> SchoolPro. All rights reserved.</p>
+        <p class="mb-0 small footer-credit">Made with care for schools in Bangladesh.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS bundle (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
